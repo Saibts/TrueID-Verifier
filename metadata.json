@@ -1,0 +1,7 @@
+{
+  "name": "TrueID Verifier",
+  "description": "AI-powered identity document verification system that cross-references visual data with barcode data to detect forgeries.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
